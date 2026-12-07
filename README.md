@@ -2,6 +2,10 @@
 
 # Laravel Go Rewardful
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-rewardful?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-rewardful/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-rewardful/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-rewardful/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-rewardful?style=flat-square)](LICENSE.md)
+
 [Rewardful](https://developers.rewardful.com/rest-api-reference) API client for [Laravel for Go](https://go.laravel.com): affiliates, affiliate links, referrals and commissions.
 
 Go port of [jeffersongoncalves/laravel-rewardful](https://github.com/jeffersongoncalves/laravel-rewardful).
